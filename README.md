@@ -1,4 +1,4 @@
-﻿# Slap Up Dine
+﻿# ❤️Slap Up Dine
 
 A responsive restaurant website for Slap Up Dine, featuring restaurant information, menu highlights, customer reviews, and links to order online.
 
